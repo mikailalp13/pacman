@@ -1,0 +1,14 @@
+# Unity build folders
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# VSCode
+.vscode/
+
+# OS junk
+.DS_Store
